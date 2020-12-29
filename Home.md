@@ -11,6 +11,8 @@
   * Channel prefix in `config/cable.yml`
   * Database names in `config/database.yml`
   * `config.active_job.queue_name_prefix` in `config/environments/production.rb`
+* Change master key
+* Change JWT secret
 * Docker
   * `image` name in `docker-compose.yml`
 * Devise
