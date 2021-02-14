@@ -17,4 +17,5 @@ Rails 6 adds support for environment specific credentials file, giving us the ab
 rails credentials:edit --environment production
 ```
 
-[Rails 6 adds support for multi environment credentials](https://blog.saeloun.com/2019/10/10/rails-6-adds-support-for-multi-environment-credentials.html)
+### References
+* [Rails 6 adds support for multi environment credentials](https://blog.saeloun.com/2019/10/10/rails-6-adds-support-for-multi-environment-credentials.html)
