@@ -21,7 +21,24 @@ cd infra
 yarn install --cwd $(pwd)
 ```
 
+Finally, in order to deploy to your AWS environment, you'll need AWS credentials. You can set them as environment variables `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`.
+
+Alternatively, if you're using AWS profiles you can specify the profile in the `cdk` command:
+
+```shell
+# unfortunately, the cdk command does not support AWS_PROFILE
+cdk <command> --profile <profile name> <options>
+```
+
 # Usage
 
-Deploy the application: `cdk deploy`
+```shell
+# list all available stacks
+cdk list
 
+# deploy a specific stack
+cdk deploy <stack name>
+
+# destroy a specific stack
+cdk destroy <stack name>
+```
