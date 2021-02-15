@@ -35,9 +35,12 @@
 * Subscriptions/Payments via Pay (Stripe being the default payment gateway)
 ## Development
 * Docker
+* [Configuration](./Configuration)
 ## Testing
 * RSpec
 * FactoryBot
 ## Server
 * GraphQL
 * Sidekiq
+## Deployment
+* [Amazon Web Services](./AWS)
