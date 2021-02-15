@@ -24,7 +24,7 @@ yarn install --cwd $(pwd)
 ```
 
 ## Setup Github Credentials
-In order for CodePipeline to pull your latest changes from Github, a Github personal access token must be created and stored in AWS secrets manager. The script expects the token to be stored under the key `<app><environment>GithubOAuthToken`, where the secret value is a JSON document with a field the same name as the secret key. Here an example of how to create a secret using the AWS CLI:
+In order for CodePipeline to pull your latest changes from Github, a Github personal access token must be created and stored in AWS secrets manager. The script expects the token to be stored under the key `<app><Env>GithubOAuthToken`, where the secret value is a JSON document with a field the same name as the secret key. Here an example of how to create a secret using the AWS CLI:
 
 ```shell
 aws secretsmanager --name myappProdGithubOAuthToken --secret-string '{"myappProdGithubOAuthToken": "mygithubaccesstoken"}'
