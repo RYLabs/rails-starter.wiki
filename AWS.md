@@ -56,6 +56,15 @@ cdk deploy <stack name>
 cdk destroy <stack name>
 ```
 
+## Setting up Pre-requisites
+
+For the deploy script to successfully run, it needs to be configured with a VPC and RDS database instance. Creating this is outside the scope of the script because:
+
+- **VPC:** Amazon limits accounts to 5 VPC per region, so this resource will likely be shared across applications.
+- **RDS:** Resources that stores data like RDS by default has delete protection, making this resource very difficult to rollback in the CDK script.
+
+Having said that, in `app.ts` we do provide an example of how to create an RDS and VPC stack for use with the app in comments. We recommend you use these as one time scripts, and comment out when done.
+
 # Working with AWS
 
 Occasionally, to troubleshoot issues in deployment environments, you'll need access to the server. The CDK script will have setup the servers so you can connect to them using Amazon's Session Manager.
