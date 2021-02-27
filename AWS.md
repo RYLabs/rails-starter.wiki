@@ -73,7 +73,8 @@ TODO: Add instructions to adding users to session group
 
 ## Setup
 
-- Install [AWS CLI](https://aws.amazon.com/cli/)
+- Install the [AWS CLI](https://aws.amazon.com/cli/)
+- Install the [Session Manager Plugin](https://docs.aws.amazon.com/systems-manager/latest/userguide/session-manager-working-with-install-plugin.html)
 - Setup AWS credentials
 - Install [jq](https://stedolan.github.io/jq/)
 
